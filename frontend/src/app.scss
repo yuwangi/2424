@@ -1,0 +1,12 @@
+@import 'taro-ui/dist/style/index.scss'; 
+
+/* Custom Global Styles for Modern Look */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f7f8fa;
+  color: #333;
+}
+
+.at-button {
+  border-radius: 8px;
+}

@@ -1,0 +1,1 @@
+"use strict";(wx["webpackJsonp"]=wx["webpackJsonp"]||[]).push([[76],{8034:function(t,c){var o="http://localhost:12424/api";c.A={API_BASE_URL:o,endpoints:{products:"".concat(o,"/products"),contact:"".concat(o,"/contact"),health:"".concat(o,"/health")}}}}]);
